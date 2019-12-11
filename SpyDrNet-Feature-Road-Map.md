@@ -13,6 +13,13 @@ How are demos?
 Feature for Future Releases
 ===========================
 
+Relsease 1.1.0
+--------------
+* Callback
+* Data manager
+
+Future Release
+--------------
 * call back framework for plugin support.
 * serialization of netlists
 * cloning objects
