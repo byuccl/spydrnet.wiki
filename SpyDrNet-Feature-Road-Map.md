@@ -17,15 +17,27 @@ Relsease 1.1.0
 --------------
 * Callback
 * Data manager
+* update parser to use data manager
+* verilog parser
+
+
+Release 1.2.0
+-------------
+* cloning
+* serializtion
+* deep copy
+
+Release 1.3.0
+------------
+* make all instances have unique definitions
+* Uniquify
+
+Release 1.4.0
+-------------
+* virtual instances support
 
 Future Release
 --------------
-* call back framework for plugin support.
-* serialization of netlists
-* cloning objects
-* deep copy
-* dynamic property manager / quick lookups
-* virtual instances support
 * connectors / inverters
 * resource utilization tracker
 * vendor primitive library support
@@ -35,6 +47,7 @@ Future Release
 * Pyeda support.
 * FOSS EDA ecosystem support?
 * C++ implementation?
+* more languages
 
 Functionality we want to support:
 =================================
