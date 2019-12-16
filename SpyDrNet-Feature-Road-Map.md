@@ -15,6 +15,7 @@ Feature for Future Releases
 
 Relsease 1.1.0
 --------------
+* Clarify license
 * Callback
 * Data manager
 * update parser to use data manager
