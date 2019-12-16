@@ -86,3 +86,32 @@ EDIF to generic netlist transformations:
 * reordering of pins
 * ofuscations of netlist for security
 * actually changing how a lut is wired without changing functionality
+
+# Future Work
+
+For the release:
+We need good API examples
+Complete API, object removal
+We need good documentation
+
+Prerelease for before the holidays
+
+- check the projects tab on github for some information on this.
+- we need to define the documentation pre-release as well.
+
+We need a release check
+
+1.1.0
+new formats
+merge netlists
+constraint handling
+
+Serializer of the itermediate representation look into pickle (for now) and json
+Properties and names need work
+callbacks
+property management 
+
+EDIF parser rework to use the creation API
+EDIF composer rework to use the analysis API
+
+Add plugin capability. - this should probably be discussed more with nailed down details.
