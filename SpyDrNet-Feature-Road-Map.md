@@ -2,8 +2,7 @@
 
 # Future Release
 
-Release 1.1.0
---------------
+## Release 1.1.0
 * API
   * Callback
   * Data manager
@@ -13,15 +12,14 @@ Release 1.1.0
   * Add more comments to examples to explain what is going on
   * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?")
   * More examples:
-    * Flattening using Python (DEV
+    * Flattening using Python (See development branch)
     * Create a connectivity graph example
-* Target date: **January 10, 2020**
-
-* Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons)
 * Documentation
+  * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons)
   * Add links to related projects on "Other Information" in "Introduction" section
   * API Section: consider cleaning up organization a bit
   * Provide a figure of a very simple circuit and highlight what objects represent each of these components. 
+* Target date: **January 10, 2020**
 
 
 Release 1.2.0
@@ -30,6 +28,7 @@ Release 1.2.0
 * serializtion
 * deep copy
 * verilog parser
+* Target date: **January 10, 2020**
 
 Release 1.3.0
 ------------
@@ -71,7 +70,6 @@ Functionality we want to support:
 
 Demos:
 ======
-
 * Hello world, low level
 * Hello world, parser
 * Hello world, more advanced
