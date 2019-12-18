@@ -1,5 +1,7 @@
 # Current Release in progress
 
+## Release 1.0
+
 # Future Release
 
 ## Release 1.1.0
