@@ -14,7 +14,7 @@
   * More examples:
     * Non-leaf definitions instanced once
     * Flattening using Python (See development branch)
-    * Create a connectivity graph example
+    * Create a connectivity graph example (Example with NetworkX)
     * Simple TMR example (brute force triplication with single output voters)
 * Add release notes
 * Documentation
