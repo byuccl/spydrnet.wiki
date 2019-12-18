@@ -1,25 +1,27 @@
-Release 1.0.0
-=========
-This release contains: everything you need to represent a netlist, accompanying documentation, demos, distribution.
+# Current Release in progress
 
-Currently we have most of this complete. We have 98% test coverage. Two tricky constructs need implmented, basically how to handle pins on the outside of an instance. Basically just populate them, if instance reference changes with a matching definition, great, otherwise disconnect all wires?
+# Future Release
 
-Still need parser updated to match the API, also address the downto issue.
-
-How is documentation?
-
-How are demos?
-
-Feature for Future Releases
-===========================
-
-Relsease 1.1.0
+Release 1.1.0
 --------------
-* Clarify license
-* Callback
-* Data manager
-* update parser to use data manager
-* verilog parser
+* API
+  * Callback
+  * Data manager
+* Parser
+  * Update parser to use data manager
+* Examples
+  * Add more comments to examples to explain what is going on
+  * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?")
+  * More examples:
+    * Flattening using Python (DEV
+    * Create a connectivity graph example
+* Target date: **January 10, 2020**
+
+* Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons)
+* Documentation
+  * Add links to related projects on "Other Information" in "Introduction" section
+  * API Section: consider cleaning up organization a bit
+  * Provide a figure of a very simple circuit and highlight what objects represent each of these components. 
 
 
 Release 1.2.0
@@ -27,6 +29,7 @@ Release 1.2.0
 * cloning
 * serializtion
 * deep copy
+* verilog parser
 
 Release 1.3.0
 ------------
