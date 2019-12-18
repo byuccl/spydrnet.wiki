@@ -12,8 +12,11 @@
   * Add more comments to examples to explain what is going on
   * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?")
   * More examples:
+    * Non-leaf definitions instanced once
     * Flattening using Python (See development branch)
     * Create a connectivity graph example
+    * Simple TMR example (brute force triplication with single output voters)
+* Add release notes
 * Documentation
   * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons)
   * Add links to related projects on "Other Information" in "Introduction" section
@@ -21,22 +24,20 @@
   * Provide a figure of a very simple circuit and highlight what objects represent each of these components. 
 * Target date: **January 10, 2020**
 
+## Release 1.2.0
+* API
+  * Cloning
+  * serialization (JSON Parser and Composer)
+  * deep copy
+* Verilog parser
+* Examples
+* Target date: **January 24, 2020**
 
-Release 1.2.0
--------------
-* cloning
-* serializtion
-* deep copy
-* verilog parser
-* Target date: **January 10, 2020**
-
-Release 1.3.0
-------------
+## Release 1.3.0
 * make all instances have unique definitions
 * Uniquify
 
-Release 1.4.0
--------------
+## Release 1.4.0
 * virtual instances support
 
 Future Release
