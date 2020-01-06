@@ -6,24 +6,25 @@
 
 ## Release 1.1.0
 * API
-  * Callback
-  * Data manager
+  * Callback (Dallin)
+  * Data manager (Dallin)
 * Parser
-  * Update parser to use data manager
+  * Update parser to use data manager (Andrew - Available Wednesday)
 * Examples
-  * Add more comments to examples to explain what is going on
-  * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?")
+  * Add more comments to examples to explain what is going on (Michael)
+  * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?") (Michael)
   * More examples:
-    * Non-leaf definitions instanced once
-    * Flattening using Python (See development branch)
-    * Create a connectivity graph example (Example with NetworkX)
-    * Simple TMR example (brute force triplication with single output voters)
+    * Non-leaf definitions instanced once (Michael)
+    * Flattening using Python (See development branch) (Michael)
+    * Create a connectivity graph example (Example with NetworkX) (Andrew)
+    * Simple TMR example (brute force triplication with single output voters) (Andrew)
 * Add release notes
 * Documentation
-  * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons)
-  * Add links to related projects on "Other Information" in "Introduction" section
-  * API Section: consider cleaning up organization a bit
-  * Provide a figure of a very simple circuit and highlight what objects represent each of these components. 
+  * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons) (Andrew)
+  * Add links to related projects on "Other Information" in "Introduction" section (Dallin)
+  * API Section: consider cleaning up organization a bit (Andrew)
+  * Provide a figure of a very simple circuit and highlight what objects represent each of these components. (Dallin)
+  * Add githublink to landing page. (Dallin)
 * Target date: **January 10, 2020**
 
 ## Release 1.2.0
