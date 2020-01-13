@@ -34,7 +34,9 @@
   * deep copy
 * Verilog parser
 * Examples
-* Target date: **January 24, 2020**
+  * TMR
+  * DWC? cisco?
+* Target date: **January 31, 2020**
 
 ## Release 1.3.0
 * make all instances have unique definitions
