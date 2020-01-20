@@ -7,9 +7,6 @@
 ## Release 1.1.0
 * API
   * Callback (Dallin)
-  * Data manager (Dallin)
-* Parser
-  * Update parser to use data manager (Andrew - Available Wednesday)
 * Examples
   * Add more comments to examples to explain what is going on (Michael)
   * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?") (Michael)
@@ -17,7 +14,6 @@
     * Non-leaf definitions instanced once (Michael)
     * Flattening using Python (See development branch) (Michael)
     * Create a connectivity graph example (Example with NetworkX) (Andrew)
-    * Simple TMR example (brute force triplication with single output voters) (Andrew)
 * Add release notes
 * Documentation
   * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons) (Andrew)
@@ -29,14 +25,24 @@
 
 ## Release 1.2.0
 * API
-  * Cloning
-  * serialization (JSON Parser and Composer)
-  * deep copy
-* Verilog parser
+  * EDIF Data manager (Dallin)
+  * Cloning / Deep Copy (Dallin)
+  * Serialization (JSON Parser and Composer) (Dallin)
+  * ['NAME'] property (Andrew)
+  * EDIF.properties to top_level (Andrew)
+  * "Virtual Instances" (Andrew)
+* Parser
+  * Update parser to use data manager and ['NAME'] property (Andrew)
+  * Convert all edif examples to verilog using vivado (Michael)
+  * Convert all edif examples to vhdl using vivado (Michael)
+  * Verilog parser (Michael)
+  * Verilog composer (Michael)
+  * Verilog to EDIF attempt (Michael)
+  * Edif to Verilog attempt (Michael)
 * Examples
-  * TMR
-  * DWC? cisco?
-* Target date: **January 31, 2020**
+  * Simple TMR example (brute force triplication with single output voters) (Andrew)
+  * DWC?
+* Target date: **January 24, 2020**
 
 ## Release 1.3.0
 * make all instances have unique definitions
