@@ -1,36 +1,19 @@
-# Current Release in progress
+# Previous Releases
+  * 1.0: 12/18/2019
+  * 1.1: 1/18/2020
 
-## Release 1.0
+# Future Releass
 
-# Future Release
-
-## Release 1.1.0
-* API
-  * Callback (Dallin)
-* Examples
-  * Add more comments to examples to explain what is going on (Michael)
-  * Fix bug in "Stats" example. Add overall statistics ("how many times a LUT4 is used?") (Michael)
-  * More examples:
-    * Non-leaf definitions instanced once (Michael)
-    * Flattening using Python (See development branch) (Michael)
-    * Create a connectivity graph example (Example with NetworkX) (Andrew)
-* Add release notes
-* Documentation
-  * Icon: Create one with vector graphics, create smaller versions (provide a set of official SpydrNet icons) (Andrew)
-  * Add links to related projects on "Other Information" in "Introduction" section (Dallin)
-  * API Section: consider cleaning up organization a bit (Andrew)
-  * Provide a figure of a very simple circuit and highlight what objects represent each of these components. (Dallin)
-  * Add githublink to landing page. (Dallin)
-* Target date: **January 10, 2020**
 
 ## Release 1.2.0
 * API
   * EDIF Data manager (Dallin)
   * Cloning / Deep Copy (Dallin)
-  * Serialization (JSON Parser and Composer) (Dallin)
   * ['NAME'] property (Andrew)
   * EDIF.properties to top_level (Andrew)
   * "Virtual Instances" (Andrew)
+* Documentation
+  * API Section: consider cleaning up organization a bit (Andrew)
 * Parser
   * Update parser to use data manager and ['NAME'] property (Andrew)
   * Convert all edif examples to verilog using vivado (Michael)
@@ -41,23 +24,25 @@
   * Edif to Verilog attempt (Michael)
 * Examples
   * Simple TMR example (brute force triplication with single output voters) (Andrew)
-  * DWC?
 * Target date: **January 24, 2020**
 
 ## Release 1.3.0
-* make all instances have unique definitions
-* Uniquify
+  * make all instances have unique definitions
+  * Uniquify
+  * Serialization (JSON Parser and Composer) (Dallin)
+  * DWC?
+  * Finalize Verilog conversion/parser/composer (more tests and examples)
 
 ## Release 1.4.0
-* virtual instances support
+* Connectivity graph, sequential graph, graph analysis (NetworkX support).
+* vendor primitive library support
+
 
 Future Release
 --------------
 * connectors / inverters
 * resource utilization tracker
-* vendor primitive library support
 * device support (bad cuts, resource tracking).
-* Connectivity graph, sequential graph, graph analysis (NetworkX support).
 * factories for parameterizable primitives.
 * Pyeda support.
 * FOSS EDA ecosystem support?
