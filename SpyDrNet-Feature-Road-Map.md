@@ -8,32 +8,47 @@
 ## Release 1.2.0
 * API
   * EDIF Data manager (Dallin)
-  * Cloning / Deep Copy (Dallin)
   * ['NAME'] property (Andrew)
+  * Definition.references
+* Documentation:
+  * simple circuit figure added to the API specification
+* Parser
+  * Convert all edif examples to verilog using vivado (Michael)
+**Targeted release date: 4 Feb 2020**
+
+## Release 1.3.0
+  * Cloning / Deep Copy (Dallin)
+  * "Virtual Instances" (Dallin)
   * EDIF.properties to top_level (Andrew)
-  * "Virtual Instances" (Andrew)
+  * EDIF Datamagager in the parser (Andrew)
+  * EDIF parser to use the defacto name property (andrew)
+  * TMR (SpyDrNet-SHREC)
 * Documentation
   * API Section: consider cleaning up organization a bit (Andrew)
 * Parser
   * Update parser to use data manager and ['NAME'] property (Andrew)
-  * Convert all edif examples to verilog using vivado (Michael)
-  * Convert all edif examples to vhdl using vivado (Michael)
+  * Verilog tokenizer using ply (Michael)
+  * Automated script that converts netlists 
+* Examples
+  * Simple TMR example (brute force triplication with single output voters) (Andrew)
+* Target date: **February 14, 2020**
+
+
+
+## Release 1.4.0
+  * Serialization (JSON Parser and Composer) (Dallin)
+  * cloning sub circuits
+  * make all instances have unique definitions
+  * Uniquify
+  * DWC?
+  * Finalize Verilog conversion/parser/composer (more tests and examples)
+
   * Verilog parser (Michael)
   * Verilog composer (Michael)
   * Verilog to EDIF attempt (Michael)
   * Edif to Verilog attempt (Michael)
-* Examples
-  * Simple TMR example (brute force triplication with single output voters) (Andrew)
-* Target date: **January 24, 2020**
 
-## Release 1.3.0
-  * make all instances have unique definitions
-  * Uniquify
-  * Serialization (JSON Parser and Composer) (Dallin)
-  * DWC?
-  * Finalize Verilog conversion/parser/composer (more tests and examples)
-
-## Release 1.4.0
+## Release 1.5.0
 * Connectivity graph, sequential graph, graph analysis (NetworkX support).
 * vendor primitive library support
 
