@@ -15,7 +15,7 @@
   * Convert all edif examples to verilog using vivado (Michael)
 **Targeted release date: 4 Feb 2020**
 
-#Future Releases
+# Future Releases
 
 ## Release 1.3.0
 * API
