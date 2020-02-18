@@ -2,8 +2,7 @@
   * 1.0: 12/18/2019
   * 1.1: 1/18/2020
 
-# Future Releass
-
+# Current Release
 
 ## Release 1.2.0
 * API
@@ -16,13 +15,15 @@
   * Convert all edif examples to verilog using vivado (Michael)
 **Targeted release date: 4 Feb 2020**
 
+#Future Releases
+
 ## Release 1.3.0
+* API
   * Cloning / Deep Copy (Dallin)
   * "Virtual Instances" (Dallin)
   * EDIF.properties to top_level (Andrew)
   * EDIF Datamagager in the parser (Andrew)
   * EDIF parser to use the defacto name property (andrew)
-  * TMR (SpyDrNet-SHREC)
 * Documentation
   * API Section: consider cleaning up organization a bit (Andrew)
 * Parser
@@ -36,17 +37,22 @@
 
 
 ## Release 1.4.0
+* API
+  * TMR (SpyDrNet-SHREC)
   * Serialization (JSON Parser and Composer) (Dallin)
   * cloning sub circuits
-  * make all instances have unique definitions
-  * Uniquify
+  * Uniquify (all instances have unique definitions)
   * DWC?
+* Documentation
+  * Document TMR, Clone, Uniquify
+* Parser
   * Finalize Verilog conversion/parser/composer (more tests and examples)
-
   * Verilog parser (Michael)
   * Verilog composer (Michael)
   * Verilog to EDIF attempt (Michael)
+* Examples
   * Edif to Verilog attempt (Michael)
+* Target Date: **March 6, 2020**
 
 ## Release 1.5.0
 * Connectivity graph, sequential graph, graph analysis (NetworkX support).
@@ -64,10 +70,6 @@ Future Release
 * FOSS EDA ecosystem support?
 * C++ implementation?
 * more languages
-
-Functionality we want to support:
-=================================
-
 * TMR across hierarchy (targeting microblaze).
 * DWC across hierarchy
 * Flattening a design.
