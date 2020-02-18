@@ -55,6 +55,7 @@
 
 Future Release
 --------------
+* DRC check. for example no pointers crossing netlist boundries.
 * connectors / inverters
 * resource utilization tracker
 * device support (bad cuts, resource tracking).
