@@ -38,6 +38,7 @@
 
 ## Release 1.4.0
 * API
+  * h-ref getcables, getwires... (dallin)
   * TMR (SpyDrNet-SHREC)
   * Serialization (JSON Parser and Composer) (Dallin)
   * cloning sub circuits
