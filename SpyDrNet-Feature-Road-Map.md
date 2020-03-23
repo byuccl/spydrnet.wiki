@@ -45,7 +45,9 @@
   * Uniquify (all instances have unique definitions)
   * DWC?
 * Documentation
-  * Document TMR, Clone, Uniquify
+  * Document TMR, Clone, Uniquify, clean up the api documentation.
+  * Documentation on how to develop. build the documentation, update release.
+  * keep secret token secret.
 * Parser
   * Finalize Verilog conversion/parser/composer (more tests and examples)
   * Verilog parser (Michael)
