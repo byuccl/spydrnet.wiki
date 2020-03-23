@@ -78,13 +78,10 @@ Verilog to VQM
  * GUIs for visualization
 
 
-## Release 1.5.0
-* Connectivity graph, sequential graph, graph analysis (NetworkX support).
-* vendor primitive library support
-
-
 Future Release
 --------------
+* Connectivity graph, sequential graph, graph analysis (NetworkX support).
+* vendor primitive library support
 * DRC check. for example no pointers crossing netlist boundries.
 * connectors / inverters
 * resource utilization tracker
