@@ -22,7 +22,7 @@
   * Simple TMR example (brute force triplication with single output voters) (Andrew)
 * Target date: **March 20, 2020**
 
-#Future Releases
+# Future Releases
 
 ## Release 1.4 - April 3rd
 Research
