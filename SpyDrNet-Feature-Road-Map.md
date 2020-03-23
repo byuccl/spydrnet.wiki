@@ -1,21 +1,9 @@
 # Previous Releases
   * 1.0: 12/18/2019
   * 1.1: 1/18/2020
+  * 1.2: 2/7/2020
 
 # Current Release
-
-## Release 1.2.0
-* API
-  * EDIF Data manager (Dallin)
-  * ['NAME'] property (Andrew)
-  * Definition.references
-* Documentation:
-  * simple circuit figure added to the API specification
-* Parser
-  * Convert all edif examples to verilog using vivado (Michael)
-**Targeted release date: 4 Feb 2020**
-
-# Future Releases
 
 ## Release 1.3.0
 * API
@@ -32,9 +20,9 @@
   * Automated script that converts netlists 
 * Examples
   * Simple TMR example (brute force triplication with single output voters) (Andrew)
-* Target date: **February 14, 2020**
+* Target date: **March 20, 2020**
 
-
+#Future Releases
 
 ## Release 1.4 - April 3rd
 Research
