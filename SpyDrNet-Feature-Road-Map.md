@@ -36,26 +36,59 @@
 
 
 
-## Release 1.4.0
-* API
-  * h-ref getcables, getwires... (dallin)
-  * TMR (SpyDrNet-SHREC)
-  * Serialization (JSON Parser and Composer) (Dallin)
-  * cloning sub circuits
-  * Uniquify (all instances have unique definitions)
-  * DWC?
-* Documentation
-  * Document TMR, Clone, Uniquify, clean up the api documentation.
-  * Documentation on how to develop. build the documentation, update release.
-  * keep secret token secret.
-* Parser
-  * Finalize Verilog conversion/parser/composer (more tests and examples)
-  * Verilog parser (Michael)
-  * Verilog composer (Michael)
-  * Verilog to EDIF attempt (Michael)
-* Examples
-  * Edif to Verilog attempt (Michael)
-* Target Date: **March 6, 2020**
+## Release 1.4 - April 3rd
+Research
+ * Read more LGRAPH papers
+Documentation
+ * Simple tutorial - how to do basic things, more detailed than the read me
+ * Creation of all things
+ * Hierarchical references
+ * Other getter functions
+ * Improve Documentation (organize the API, ensure clone uniquify hrefs all makes sense)
+ * Work on spydrnet paper. (create outline, create introduction)
+ * Discussion on clone
+API
+ * Flatten (and compare the results)
+
+## Release 1.5 - April 17th
+Research
+ * Read more LGRAPH papers
+Documentation
+ * Continue to work on the paper. (full draft)
+ * Document Flatten
+ * Discussion on flatten
+ * How to release
+ * Documentation on how to build the docs
+   * How to publish to pypi
+   * How to build the package
+API
+ * Verilog parsing
+
+
+## Release 1.6 - May 1st
+Documentation
+
+
+API
+ * Composer verilog
+ * VQM parser
+
+## Release 1.7 - May 15th
+Documentation
+ * How to build a parser/composer on SpyDrNet
+API
+ * VQM Composer
+
+## Release 1.8 - May 29th
+Verilog to VQM
+ * Edif to Verilog?
+ * Verilog to EDIF?
+ * Get input from dr. Wirthlin to polish for shrec
+
+## Release 1.9 
+ * Some form of accelerators for parsing
+ * GUIs for visualization
+
 
 ## Release 1.5.0
 * Connectivity graph, sequential graph, graph analysis (NetworkX support).
@@ -127,6 +160,7 @@ merge netlists
 constraint handling
 
 Serializer of the itermediate representation look into pickle (for now) and json
+Coordinate with other open source tools
 Properties and names need work
 callbacks
 property management 
