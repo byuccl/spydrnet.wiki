@@ -27,6 +27,7 @@
 ## Release 1.4 - April 3rd
 Research
  * Read more LGRAPH papers
+
 Documentation
  * Simple tutorial - how to do basic things, more detailed than the read me
  * Creation of all things
@@ -35,12 +36,14 @@ Documentation
  * Improve Documentation (organize the API, ensure clone uniquify hrefs all makes sense)
  * Work on spydrnet paper. (create outline, create introduction)
  * Discussion on clone
+
 API
  * Flatten (and compare the results)
 
 ## Release 1.5 - April 17th
 Research
  * Read more LGRAPH papers
+
 Documentation
  * Continue to work on the paper. (full draft)
  * Document Flatten
@@ -49,6 +52,7 @@ Documentation
  * Documentation on how to build the docs
    * How to publish to pypi
    * How to build the package
+
 API
  * Verilog parsing
 
