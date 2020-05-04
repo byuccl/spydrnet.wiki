@@ -66,7 +66,8 @@ Verilog to VQM
  * GUIs for visualization
 
 
-##release 2.0 features
+## Release 2.0 features
+require a 2.0 release before they can be included.
 
  * Rename some components
  * hierarchical instance simplifications
