@@ -66,6 +66,13 @@ Verilog to VQM
  * GUIs for visualization
 
 
+##release 2.0 features
+
+ * Rename some components
+ * hierarchical instance simplifications
+ * remove return lists instead of generators
+ * Pin simplifications
+
 Future Release
 --------------
 * Connectivity graph, sequential graph, graph analysis (NetworkX support).
