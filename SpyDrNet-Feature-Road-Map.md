@@ -2,27 +2,9 @@
   * 1.0: 12/18/2019
   * 1.1: 1/18/2020
   * 1.2: 2/7/2020
+  * 1.3: 4/20/2020
 
 # Current Release
-
-## Release 1.3.0
-* API
-  * Cloning / Deep Copy (Dallin)
-  * "Virtual Instances" (Dallin)
-  * EDIF.properties to top_level (Andrew)
-  * EDIF Datamagager in the parser (Andrew)
-  * EDIF parser to use the defacto name property (andrew)
-* Documentation
-  * API Section: consider cleaning up organization a bit (Andrew)
-* Parser
-  * Update parser to use data manager and ['NAME'] property (Andrew)
-  * Verilog tokenizer using ply (Michael)
-  * Automated script that converts netlists 
-* Examples
-  * Simple TMR example (brute force triplication with single output voters) (Andrew)
-* Target date: **March 20, 2020**
-
-# Future Releases
 
 ## Release 1.4 - April 3rd
 Research
@@ -39,6 +21,8 @@ Documentation
 
 API
  * Flatten (and compare the results)
+
+# Future Releases
 
 ## Release 1.5 - April 17th
 Research
