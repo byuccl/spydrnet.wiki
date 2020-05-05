@@ -99,6 +99,15 @@ Future Release
   * Identify clock sources.
   * Identify clock domain crossings.
   * Identify synchronizers.
+* Shortcuts on Hrefs:
+  * There are a lot of things we could shortcut when it comes to hrefs but in general if there were a way to pass through to the item's calls from the href it would be nice. Lets just start with the instance calls.
+example long ways:
+  * for an instance:
+`href.item.reference`
+`href.item.parent`
+  * could be shortened to
+`href.reference`
+`href.parent`
 
 Demos:
 ======
