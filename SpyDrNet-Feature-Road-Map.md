@@ -73,6 +73,7 @@ require a 2.0 release before they can be included.
  * hierarchical instance simplifications
  * remove return lists instead of generators
  * Pin simplifications
+ * remove href port and cable layers, have the parent of all things be instances #89
 
 Future Release
 --------------
