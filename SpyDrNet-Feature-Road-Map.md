@@ -29,6 +29,7 @@ Research
  * Read more LGRAPH papers
 
 Documentation
+ * diagram explaining hrefs
  * Continue to work on the paper. (full draft)
  * Document Flatten
  * Discussion on flatten
