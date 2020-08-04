@@ -24,15 +24,12 @@ API
 
 # Future Releases
 
-## Release 1.5 - April 17th
-Research
- * Read more LGRAPH papers
+## Release 1.5 - August 7th
 
 Documentation
- * diagram explaining hrefs
- * Continue to work on the paper. (full draft)
+ * UML like diagram of the netlist data structure
+ * Diagram explaining Hierarchical References
  * Document Flatten
- * Discussion on flatten
  * How to release
  * Documentation on how to build the docs
    * How to publish to pypi
@@ -41,14 +38,14 @@ Documentation
 API
  * Verilog parsing
 
-
-## Release 1.6 - May 1st
+## Release 1.6 - August 21st
 Documentation
-
+ * Organization in our documentation much like how it is seen in Networkx
 
 API
  * Composer verilog
- * VQM parser
+ * EDIF to verilog
+ * Verilog to EDIF
 
 ## Release 1.7 - May 15th
 Documentation
