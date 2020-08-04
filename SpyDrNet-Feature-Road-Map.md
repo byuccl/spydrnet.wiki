@@ -46,14 +46,22 @@ API
  * Composer verilog
  * EDIF to verilog
  * Verilog to EDIF
+ * Shortcuts
 
-## Release 1.7 - May 15th
+## Release 1.6.1 - August 28th
+Documentation
+ * Tighten up for the end of summer
+
+API
+ * Address as many known bugs as we can, to tighten existing code base for summer
+
+## Release 1.7
 Documentation
  * How to build a parser/composer on SpyDrNet
 API
  * VQM Composer
 
-## Release 1.8 - May 29th
+## Release 1.8 
 Verilog to VQM
  * Edif to Verilog?
  * Verilog to EDIF?
@@ -75,26 +83,27 @@ require a 2.0 release before they can be included.
 
 Future Release
 --------------
-* Connectivity graph, sequential graph, graph analysis (NetworkX support).
-* vendor primitive library support
+* Connectivity graph, sequential graph, graph analysis (NetworkX support). <- SHREC?
+* vendor primitive library support <- SHREC?
 * DRC check. for example no pointers crossing netlist boundries.
-* connectors / inverters
-* resource utilization tracker
-* device support (bad cuts, resource tracking).
-* factories for parameterizable primitives.
+* connectors / inverters (useful for VQM support and Verilog support);
+  * assign wire1 = wire2; u0 module_def(.clk(!clkn)) or module_def(.clk(~clkn))
+* resource utilization tracker (budget for partial TMR/DWC). <-SHREC related?
+* device support (bad cuts, resource tracking). <-SHREC?
+* factories for parameterizable primitives. <- May be important for VQM support.
 * Pyeda support.
-* FOSS EDA ecosystem support?
+* FOSS EDA ecosystem support? <- Really interesting to look into: Proprietary Vivado, Verific, (Mentor Graphics TMR?, Synopsis TMR?); FOSS - LiveHD, Yosis, BYU EDIF Tools, ABC, MyHDL, PyMTL
 * C++ implementation?
 * more languages
-* TMR across hierarchy (targeting microblaze).
-* DWC across hierarchy
-* Flattening a design.
-* Make non-leaf definitions unique.
+* TMR across hierarchy (targeting microblaze). <- SHREC?
+* DWC across hierarchy <- SHREC?
+* Flattening a design. (done? What about doing it to only a part of the design though?)
+* Make non-leaf definitions unique. (Done? What about doing it to only a part of the design though?)
 * Translation from one netlist format into another.
 * Report leaf-cell utilization
 * Report how many nets a netlist has
 * topological sort of libraries, definitions, cells, detect dependency loops (this library uses a definition in another library, but that definition instances a definition in the same library.
-* clock domain analysis:
+* clock domain analysis: <- SHREC
   * Identify clock sources.
   * Identify clock domain crossings.
   * Identify synchronizers.
