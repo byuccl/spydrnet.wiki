@@ -24,45 +24,44 @@ API
 
 # Future Releases
 
-## Release 1.5 - August 7th
+## Release 1.5 - August 31st
 
 Documentation
- * UML like diagram of the netlist data structure
+ * None
+
+API
+ * Verilog parsing
+ * Verilog composer
+
+## Release 1.6 - September 11th
+Documentation
+UML like diagram of the netlist data structure
  * Diagram explaining Hierarchical References
  * Document Flatten
  * How to release
  * Documentation on how to build the docs
    * How to publish to pypi
    * How to build the package
-
-API
- * Verilog parsing
-
-## Release 1.6 - August 21st
-Documentation
  * Organization in our documentation much like how it is seen in Networkx
 
-API
- * Composer verilog
- * EDIF to verilog
- * Verilog to EDIF
- * Shortcuts
-
-## Release 1.6.1 - August 28th
+## Release 1.6.1 - September 25th
 Documentation
  * Tighten up for the end of summer
 
 API
  * Address as many known bugs as we can, to tighten existing code base for summer
 
-## Release 1.7
+## Release 1.7 - October 9th, 2020
 Documentation
  * How to build a parser/composer on SpyDrNet
 API
- * VQM Composer
+ * EDIF to verilog
+ * Verilog to EDIF
+ * Shortcuts
 
 ## Release 1.8 
 Verilog to VQM
+ * VQM Composer
  * Edif to Verilog?
  * Verilog to EDIF?
  * Get input from dr. Wirthlin to polish for shrec
