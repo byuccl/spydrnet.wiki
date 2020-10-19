@@ -15,6 +15,9 @@ Verilog Parser:
 EDIF Parser:
 
  * Make sure this create mutli bit cables and ports
+ * use the complex name instead of the rename by default
+   * https://www.xilinx.com/support/answers/1554.html
+   * http://electrosofts.com/verilog/identifiers.html#:~:text=An%20identifier%20is%20any%20sequence,are%20considered%20to%20be%20different.
 
 Verilog Composer:
 
