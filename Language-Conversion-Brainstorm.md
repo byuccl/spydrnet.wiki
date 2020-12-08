@@ -1,3 +1,13 @@
+*General principles*
+
+Some goals
+
+Generic
+Versatile
+Compatible
+
+Generic: The intermediate representation aims to represent all netlists. New features that existing parsers and composers aren't expected to handle shouldn't be added. Constructs that are specific to a single language can probably be recreated using existing features.
+
 *Verilog to EDIF*
 
 EDIF Composer:
