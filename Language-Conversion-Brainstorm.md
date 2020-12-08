@@ -1,12 +1,14 @@
 *General principles*
 
-Some goals
+While creating the intermediate representation we focused on meeting 3 guiding principles.
 
-Generic
-Versatile
-Compatible
+Generic, Versatile, Compatible
 
-Generic: The intermediate representation aims to represent all netlists. New features that existing parsers and composers aren't expected to handle shouldn't be added. Constructs that are specific to a single language can probably be recreated using existing features.
+Generic: The intermediate representation aims to represent all netlists. New features that existing parsers and composers aren't expected to handle shouldn't be added. Constructs that are specific to a single language can probably be recreated using existing features. One such example is the verilog assignment statement which could be bypassed entirely by careful naming, or it could be worked around by creating an assignment logic block which is implemented using a new definition and instances of that definition.
+
+Versatile: We wanted the intermediate representation to fulfill a variety of needs for constructs in all languages. Some things may need to be added for a particular composer and parser. If possible the parser and composer of that construct should be designed to handle new constructs. Metadata dictionaries are useful for this. The EDIF format, as created by Xilinx Vivado, has a rename property used to maintain names which would not be valid. Since this information is not important structural information, SpyDrNet uses the metadata dictionary to hold the information needed to maintain the renaming structure through the SpyDrNet. This information can be safely ignored when writing to another format because the real, complex name is used in the name field. When the information is not present, rename fields can easily be generated in the composer when they are not present.
+
+Compatible: SpyDrNet was intended to be compatible with a variety of netlist structures. To maintain this compatibility when parsing a new language think of how the constructs might be represented in a different language. This can help to maintain compatility with other languages.
 
 *Verilog to EDIF*
 
