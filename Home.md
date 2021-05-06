@@ -14,8 +14,8 @@ All changes on SpyDrNet must be performed through the process of pull requests. 
 4. use `git rebase mater` if the master is updated before your work was merged to get the latest master code.
 5. Create pytest cases in the test folder closest to your working directory.
 6. run pytest on the main directory. This will run all the tests in all the subdirectories, and make sure all tests are passed.
-7. Create a pull request on the SpyDrNet github page
-8. Have an admin review your work
+7. Create a pull request on the SpyDrNet GitHub page
+8. Have an admin review your work and merge the branch
 9. Travis CI will check all of the pytests against different versions of Python3. The code has to pass those. If it doesn't then rework your code
 10. Congrats! You just made a contribution to SpyDrNet
 
