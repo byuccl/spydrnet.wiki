@@ -1,4 +1,4 @@
-# # # Installing pip
+### Installing pip
 `sudo apt install python3-pip` (Linux)
 # # # Installing necessary stuff for documentation (Sphinx)
 # # # # Sphinx
