@@ -7,11 +7,11 @@
   * 1.5.0: 9/1/2020
   * 1.6.0: 9/24/2020
   * 1.7.0: 1/21/2021
-  * 1.8.0: 4/23/2021
+
 
 
 # Current Release
-
+  * 1.8.0: 4/23/2021
 ## Release 1.4 - April 3rd
 Research
  * Read more LGRAPH papers
