@@ -1,13 +1,13 @@
 ### Installing pip
 `sudo apt install python3-pip` (Linux)
-# # # Installing necessary stuff for documentation (Sphinx)
-# # # # Sphinx
+### Installing necessary stuff for documentation (Sphinx)
+#### Sphinx
 `pip3 install -U sphinx`
-# # # # Sphinx-gallery
+#### Sphinx-gallery
 `pip3 install sphinx-gallery`
-# # # # Sphinx_rtd_theme
+#### Sphinx_rtd_theme
 `pip3 install sphinx_rtd_theme`
-# # # # Matplotlib
+#### Matplotlib
 `pip3 install -U matplotlib`
-# # # # Networkx
+#### Networkx
 `pip3 install networkx`
