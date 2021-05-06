@@ -11,3 +11,5 @@
 `pip3 install -U matplotlib`
 #### Networkx
 `pip3 install networkx`
+
+You can automatically install all of these tools at once by executing `make install` in the docs folder
