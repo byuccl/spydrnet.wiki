@@ -20,4 +20,9 @@
   * AND2 is the reference of and2_1
   * See [image](https://byuccl.github.io/spydrnet/docs/stable/_images/ExampleCircuit.png), it’s pretty much what minimal.py is
 
+* Here is a good exercise to learn libraries, definitions, and instances: [example_hierarchy.py](https://drive.google.com/file/d/1lTfg_pafBf88I7Bl7xoomqWky3JdjjLm/view?usp=sharing)
+  * Read through it. Learn it.
+  * Then implement the staff portion
+  * You may want to add your function that prints each library with its definitions
+
 
