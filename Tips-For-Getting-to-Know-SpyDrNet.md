@@ -1,5 +1,6 @@
 * Read everything in the documentation
 * Dive in. As you go, you’ll learn and discover questions you have
+* Consult the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions
 * Functions to write that can help learning as you go:
   * Print all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
