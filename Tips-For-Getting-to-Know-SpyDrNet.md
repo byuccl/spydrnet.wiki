@@ -1,17 +1,17 @@
 * Read everything in the documentation
-* Dive in. As you go, you’ll learn and also discover questions you have
+* Dive in. As you go, you’ll learn and discover questions you have
 * Functions to write that can help learning as you go:
   * Print all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
   * Print which wires/cables connect which instances/ports
 * Parents, children, definitions, instances, and references
   * Run the following in minimal.py:  
-```  
-temp = next(netlist.libraries[0].get_instances("and2_1"),None)  
-print("Instance:",temp.name)  
-print("Reference:",temp.reference.name)  
-print("Parent:",temp.parent.name)  
-```
+    ```  
+    temp = next(netlist.libraries[0].get_instances("and2_1"),None)  
+    print("Instance:",temp.name)  
+    print("Reference:",temp.reference.name)  
+    print("Parent:",temp.parent.name)  
+    ```
   * So……..
   * It looks inside library[0] for the instance “and2_1”. When it finds it, it prints its name, its reference, and its parent.
   * widget instances AND2 as and2_1
@@ -26,8 +26,8 @@ print("Parent:",temp.parent.name)
   * You may want to add your function that prints each library with its definitions
 
 * Try out SpyDrNet for yourself
-  * Open an old vivado project, open the elaborated design, write_edif to a file. 
-  * Then go to SpyDrNet and parse it (use netlist = sdn.parse(file_name)). 
+  * Open an old vivado project, open the elaborated design, write_edif to a file
+  * Then use SpyDrNet to parse it (use netlist = sdn.parse(file_name)) 
   * Look through all the info it gets for you (you may want to use the functions you wrote before to lay out the info for you)
 
 * Ports, pins, cables, and wires
@@ -41,14 +41,14 @@ print("Parent:",temp.parent.name)
 
 * Metadata, and the EDIF.properties and Verilog.properties dictionaries
   * Metadata is the stuff not in the module but is still important information (e.g. timescale)
-  * The dictionaries store metadata stuff that we want to remember. When the parser sees it, it goes into the dictionary so we can remember it and put it back later.
+  * The dictionaries store metadata stuff that we want to remember. When the parser sees it, it puts that information into the dictionary so we can remember it and put it back later
 
 * Inner and Outer Pins
-  * Inner pins are in definitions. Every definition has one set of inner pins.
-  * Outer pins are in instances. Each instance has a set of outer pins that corresponds to a definition’s inner pins.
+  * Inner pins are in definitions. Every definition has one set of inner pins
+  * Outer pins are in instances. Each instance has a set of outer pins that corresponds to its reference definition’s inner pins
   * These pins are the bridge between the definition and outside instances
-  * Most of the time, you can get away without even having to think about these because SpyDrNet automatically takes care of it.
-  * To see where  inner and outer pins are used,  run the following in minimal.py (it looks at each instance its reference and says if each’s pins are inner or outer)
+  * Most of the time, you can get away without even having to think about these because SpyDrNet automatically takes care of it
+  * To see where  inner and outer pins are used,  run the following in minimal.py (it looks at each instance and its reference and says if each’s pins are inner or outer)
 ```
 def pin_type(current_instance):
     print("Instance:",current_instance.name," Reference definition:",current_instance.reference.name)
