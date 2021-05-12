@@ -13,7 +13,7 @@
          * **InnerPin**
              * inner pins are in definitions. Every definition has one set of inner pins.
          * **OuterPin**
-             * outer pins are on instances. Each instance has a set of outer pins that corresponds to a definition’s inner pins.
+             * outer pins are on instances. Each instance has a set of outer pins that corresponds to its reference definition’s inner pins.
  * **Cable**
      * cables are bundles of wires. Wires are inside cables
  * **Wire**
