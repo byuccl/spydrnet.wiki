@@ -6,12 +6,12 @@
   * Print which wires/cables connect which instances/ports
 * Parents, children, definitions, instances, and references
   * Run the following in minimal.py:  
-    ```  
+```  
 temp = next(netlist.libraries[0].get_instances("and2_1"),None)  
 print("Instance:",temp.name)  
 print("Reference:",temp.reference.name)  
 print("Parent:",temp.parent.name)  
-    ```
+```
   * So……..
   * It looks inside library[0] for the instance “and2_1”. When it finds it, it prints its name, its reference, and its parent.
   * widget instances AND2 as and2_1
