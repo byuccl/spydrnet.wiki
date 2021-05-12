@@ -25,4 +25,51 @@
   * Then implement the staff portion
   * You may want to add your function that prints each library with its definitions
 
+* Try out SpyDrNet for yourself
+  * Open an old vivado project, open the elaborated design, write_edif to a file. 
+  * Then go to SpyDrNet and parse it (use netlist = sdn.parse(file_name)). 
+  * Look through all the info it gets for you (you may want to use the functions you wrote before to lay out the info for you)
+
+* Ports, pins, cables, and wires
+  * Ports are the input/output ‘slots’ of each definition (e.g. A,B, and Q of a simple AND gate)
+  * Pins are on ports
+  * Wires connect pins to pins. Wires can connect to as many pins as desired (not just two)
+  * Ports (inputs and outputs of stuff) are connected by pins and wires
+  * Cables are bundles of wires. Wires are inside cables
+
+* Try writing your own simple netlist from scratch using SpyDrNet (use minimal.py as a model)
+
+* Metadata, and the EDIF.properties and Verilog.properties dictionaries
+  * Metadata is the stuff not in the module but is still important information (e.g. timescale)
+  * The dictionaries store metadata stuff that we want to remember. When the parser sees it, it goes into the dictionary so we can remember it and put it back later.
+
+* Inner and Outer Pins
+  * Inner pins are in definitions. Every definition has one set of inner pins.
+  * Outer pins are in instances. Each instance has a set of outer pins that corresponds to a definition’s inner pins.
+  * These pins are the bridge between the definition and outside instances
+  * Most of the time, you can get away without even having to think about these because SpyDrNet automatically takes care of it.
+  * To see where  inner and outer pins are used,  run the following in minimal.py (it looks at each instance its reference and says if each’s pins are inner or outer)
+```
+def pin_type(current_instance):
+    print("Instance:",current_instance.name," Reference definition:",current_instance.reference.name)
+    for pin in current_instance.pins:
+        if pin.__class__ is sdn.OuterPin:
+            print("   Instance pin is outer")
+        elif pin.__class__ is sdn.InnerPin:
+            print("   Instance pin is inner")
+    for pin in current_instance.reference.get_pins():
+        if pin.__class__ is sdn.OuterPin:
+            print("   Definition pin is outer")
+        elif pin.__class__ is sdn.InnerPin:
+            print("   Definition pin is inner")
+ 
+for instance in netlist.get_instances():
+    pin_type(instance)
+```
+
+
+
+
+
+
 
