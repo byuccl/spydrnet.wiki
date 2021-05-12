@@ -7,3 +7,6 @@ N modular redundancy including:
 Flatten Netlists
 
 Uniquify Netlists
+
+Create and visualize a netlist:
+https://github.com/JensRestemeier/EdifTests
