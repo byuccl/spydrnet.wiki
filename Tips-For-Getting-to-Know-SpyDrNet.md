@@ -18,6 +18,6 @@
   * widget is the parent of and2_1
   * and2_1 is the child of widget
   * AND2 is the reference of and2_1
-  * See image, it’s pretty much what minimal.py is
+  * See [image](https://byuccl.github.io/spydrnet/docs/stable/_images/ExampleCircuit.png), it’s pretty much what minimal.py is
 
 
