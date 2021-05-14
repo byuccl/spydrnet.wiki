@@ -65,6 +65,13 @@ API
  * Verilog to EDIF
  * Shortcuts
 
+## Release 1.9
+Documentation
+ * Diagrams for every part of the IR,
+ * More Documentation in the examples
+ * Vivado examples.
+    * how to generate an edif file 
+
 ## Release 1.8 
 Verilog to VQM
  * VQM Composer
