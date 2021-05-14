@@ -67,10 +67,22 @@ API
 
 ## Release 1.9
 Documentation
- * Diagrams for every part of the IR,
+ * Diagrams and examples for every part of the IR,
  * More Documentation in the examples
  * Vivado examples.
-    * how to generate an edif file 
+    * how to generate an edif file
+ * Add comments to inner and outer pins information on the minimal.py
+ * Piece out the reference section in the documentation
+    * move the api summary to it's own section.
+    * combine installation sections
+    * move the metadata introduction to 
+ * Add better section on metadata
+    * add a section on how the metadata is used
+    * include Name and edif identifier and properties.
+Development
+ * add a shortcut to get the higher index on a cable and port
+ * add a shortcut to get the properties of the object
+
 
 ## Release 1.8 
 Verilog to VQM
