@@ -79,20 +79,21 @@ Documentation
  * Add better section on metadata
     * add a section on how the metadata is used
     * include Name and edif identifier and properties.
+ * Document how to use the get_cable functions
 
 Development
  * add a shortcut to get the higher index on a cable and port
  * add a shortcut to get the properties of the object
+ * make a shortcut to cable.wire be cable.wires[0] and port.pin to port.pins[0]
 
-
-## Release 1.8 
+## Release 1.10 
 Verilog to VQM
  * VQM Composer
  * Edif to Verilog?
  * Verilog to EDIF?
  * Get input from dr. Wirthlin to polish for shrec
 
-## Release 1.9 
+## Release 1.11 
  * Some form of accelerators for parsing
  * GUIs for visualization
 
