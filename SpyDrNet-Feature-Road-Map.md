@@ -109,6 +109,7 @@ require a 2.0 release before they can be included.
 
 Future Release
 --------------
+* Pretty print
 * Connectivity graph, sequential graph, graph analysis (NetworkX support). <- SHREC?
 * vendor primitive library support <- SHREC?
 * DRC check. for example no pointers crossing netlist boundries.
