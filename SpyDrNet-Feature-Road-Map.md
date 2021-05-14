@@ -8,62 +8,35 @@
   * 1.6.0: 9/24/2020
   * 1.7.0: 1/21/2021
 
-
-
 # Current Release
   * 1.8.0: 4/23/2021
-## Release 1.4 - April 3rd
-Research
- * Read more LGRAPH papers
 
-Documentation
- * Simple tutorial - how to do basic things, more detailed than the read me
- * Creation of all things
- * Hierarchical references
- * Other getter functions
- * Improve Documentation (organize the API, ensure clone uniquify hrefs all makes sense)
- * Work on spydrnet paper. (create outline, create introduction)
- * Discussion on clone
+## Release 1.8 - April 23, 2021
+Documentation:
+* Added an example to build the diagram in API Reference called minimal.py
+* Incorporated the example in the documentation
 
-API
- * Flatten (and compare the results)
+API:
+* Edif parser combines nets into a cable when they have sequential numbering in using vivado style naming.
+* Edif composer will split multi bit cables into individual nets that attempt to follow vivado style naming syntax.
+* Most Intermediate representation elements have a better print function.
+
+Known issues:
+* Documentation number is currently unspecified. Will fix in 1.8.1
+* Verilog support is alpha. Issues are known to exist. Will improve in 1.8.1
+* some features may not work in Python 3.5 please use 1.7 planned fix in 1.8.1
 
 # Future Releases
 
-## Release 1.5 - August 31st
-
-Documentation
- * None
-
-API
- * Verilog parsing
- * Verilog composer
-
-## Release 1.6 - September 11th
-Documentation
-UML like diagram of the netlist data structure
- * Diagram explaining Hierarchical References
- * Document Flatten
- * How to release
- * Documentation on how to build the docs
-   * How to publish to pypi
-   * How to build the package
- * Organization in our documentation much like how it is seen in Networkx
-
-## Release 1.6.1 - September 25th
-Documentation
- * Tighten up for the end of summer
+## Release 1.8.1 planned May 19, 2021
+Documentation:
+* add additional examples to the documentation including some examples of visualization
+* add a link in the documentation to a graph-viz plugin that leverages SpyDrNet to visualize smaller netlists.
+* correct some spelling and minor issues
 
 API
- * Address as many known bugs as we can, to tighten existing code base for summer
-
-## Release 1.7 - October 9th, 2020
-Documentation
- * How to build a parser/composer on SpyDrNet
-API
- * EDIF to verilog
- * Verilog to EDIF
- * Shortcuts
+* Fix bugs with the Verilog Parser and composer
+* Many additional tests related to Verilog
 
 ## Release 1.9
 Documentation
@@ -88,6 +61,7 @@ Development
  * add a shortcut to get the higher index on a cable and port
  * add a shortcut to get the properties of the object
  * make a shortcut to cable.wire be cable.wires[0] and port.pin to port.pins[0]
+ * add the examples to the tests.
 
 ## Release 1.10 
 Verilog to VQM
@@ -112,7 +86,7 @@ require a 2.0 release before they can be included.
 
 Future Release
 --------------
-* Pretty print
+* improve the Pretty print
 * Connectivity graph, sequential graph, graph analysis (NetworkX support). <- SHREC?
 * vendor primitive library support <- SHREC?
 * DRC check. for example no pointers crossing netlist boundries.
