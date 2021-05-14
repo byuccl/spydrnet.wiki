@@ -80,6 +80,9 @@ Documentation
     * add a section on how the metadata is used
     * include Name and edif identifier and properties.
  * Document how to use the get_cable functions
+ * better documentation for the hierarchical references (used in TMR)
+ * Documentation on the namespace manager
+ * Document the callbacks features.
 
 Development
  * add a shortcut to get the higher index on a cable and port
