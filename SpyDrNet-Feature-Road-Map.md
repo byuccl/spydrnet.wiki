@@ -59,7 +59,10 @@ Documentation
 
 Development
  * add a shortcut to get the higher index on a cable and port
+    * create a shortcut to get a cable or pin by real index instead of just indexing in the pin or wire list. (adjust for the lower index)
+    * Shortcut for the width.
  * add a shortcut to get the properties of the object
+    * these are currently stored in the metadata as something like "edif.properties" and "verilog.parameters" or something. Look into this.
  * make a shortcut to cable.wire be cable.wires[0] and port.pin to port.pins[0]
  * add the examples to the tests.
 
