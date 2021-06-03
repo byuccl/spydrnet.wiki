@@ -124,6 +124,7 @@ example long ways:
 `href.reference`
 `href.parent`
 * Support Constraint files
+* improve netlist comparator.
 
 Demos:
 ======
