@@ -56,15 +56,9 @@
 def pin_type(current_instance):
     print("Instance:",current_instance.name," Reference definition:",current_instance.reference.name)
     for pin in current_instance.pins:
-        if pin.__class__ is sdn.OuterPin:
-            print("   Instance pin is outer")
-        elif pin.__class__ is sdn.InnerPin:
-            print("   Instance pin is inner")
+        print("\tInstance pin: ",pin.__class__)
     for pin in current_instance.reference.get_pins():
-        if pin.__class__ is sdn.OuterPin:
-            print("   Definition pin is outer")
-        elif pin.__class__ is sdn.InnerPin:
-            print("   Definition pin is inner")
+        print("\tDefinition pin: ",pin.__class__)
  
 for instance in netlist.get_instances():
     pin_type(instance)
