@@ -1,4 +1,4 @@
-* Read everything in the documentation
+* Read everything in the [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
 * Dive in. As you go, you’ll learn and discover questions you have
 * Consult the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions
 * Functions to write that can help learning as you go:
