@@ -1,9 +1,9 @@
-* Read everything in the [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
+* First, read over the SpyDrNet [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
   * work through the tutorial
   * look through and run the examples
-* Dive into using SpyDrNet. As you go, you’ll learn and discover questions you have
-* Consult the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
-* Functions you could write to help illustrate the SpyDrNet objects:
+  * refer back to it often
+* Review the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
+* Write functions that do the following to get a feel for SpyDrNet:
   * Print the names of all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
   * Print which wires/cables connect which instances/ports
@@ -22,17 +22,13 @@
   * widget is the parent of and2_1
   * and2_1 is the child of widget
   * AND2 is the reference of and2_1
-  * See [image](https://byuccl.github.io/spydrnet/docs/stable/_images/ExampleCircuit.png), it’s pretty much what minimal.py is
+  * See [image](https://byuccl.github.io/spydrnet/docs/stable/_images/ExampleCircuit.png), it’s pretty much what minimal.py creates
 
-* Here is a good exercise to learn libraries, definitions, and instances: [example_hierarchy.py](https://drive.google.com/file/d/1lTfg_pafBf88I7Bl7xoomqWky3JdjjLm/view?usp=sharing)
-  * Read through it. Learn it.
-  * Then implement the staff portion
-  * You may want to add your function that prints each library with its definitions
-
-* Try out SpyDrNet for yourself
+* Parse an old project into SpyDrNet
   * Open an old Vivado project, open the elaborated design, get the netlist by typing "write_edif <filename>" in the tcl console
   * Then use SpyDrNet to parse it (use netlist = sdn.parse(file_name)) 
-  * Look through all the info it gets for you. Notice how the instances and definitions match up with the design you created in Vivado.
+  * Look through all the info that SpyDrNet now holds for you. Notice how the instances and definitions match up with the design you created in Vivado.
+  * Compare the wire connections in the schematic of the design in Vivado against the wire connections in SpyDrNet. They match up!
 
 * Ports, pins, cables, and wires
   * Ports are the input/output ‘slots’ of each definition (e.g. A,B, and Q of a simple AND gate)
@@ -42,10 +38,6 @@
   * Cables are bundles of wires. Wires are inside cables
 
 * Try writing your own simple netlist from scratch using SpyDrNet (use [minimal.py](https://byuccl.github.io/spydrnet/docs/stable/auto_examples/basic/minimal.html#sphx-glr-auto-examples-basic-minimal-py) as a model)
-
-* Metadata, and the EDIF.properties and Verilog.properties dictionaries
-  * Metadata is the stuff not in the module but is still important information (e.g. timescale)
-  * The dictionaries store metadata stuff that we want to remember. When the parser sees it, it puts that information into the dictionary so we can remember it and put it back later
 
 * Inner and Outer Pins
   * Inner pins are on definitions. Every definition has one set of inner pins
