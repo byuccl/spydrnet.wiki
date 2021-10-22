@@ -51,7 +51,7 @@
   * Inner pins are on definitions. Every definition has one set of inner pins
   * Outer pins are on instances. Each instance has a set of outer pins that corresponds to its reference definition’s inner pins
   * These pins are the bridge between the definition and outside instances
-  * To see where inner and outer pins are used,  run the following in minimal.py (it looks at each instance and its reference and says if each’s pins are inner or outer)
+  * To see where inner and outer pins are used,  run the following in minimal.py (it displays the pin type (class) of each instance and definition's pins)
 ```
 def pin_type(current_instance):
     print("Instance:",current_instance.name," Reference definition:",current_instance.reference.name)
