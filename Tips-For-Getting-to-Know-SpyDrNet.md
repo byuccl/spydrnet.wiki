@@ -55,7 +55,7 @@ def pin_type(current_instance):
 for instance in netlist.get_instances():
     pin_type(instance)
 ```
-![image](https://docs.google.com/drawings/d/1lgOLIW0UJ_H9cXDMaosN24kgxGBHc7uYn0wlmJJg66k/edit)
+![image](https://drive.google.com/file/d/1tcwigyfYP8PLgJ41NZFlo0Je1AB4ha4L/view?usp=sharing)
 
 
 
