@@ -7,6 +7,7 @@
   * Print the names of all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
   * Print which wires/cables connect which instances/ports
+  * Note: example implementations of these functions can be found in [this example](https://byuccl.github.io/spydrnet/docs/stable/auto_examples/basic/display_info.html)
 * Parents, children, definitions, instances, and references
   * Run the following in [minimal.py](https://byuccl.github.io/spydrnet/docs/stable/auto_examples/basic/minimal.html#sphx-glr-auto-examples-basic-minimal-py):  
     ```  
