@@ -1,5 +1,5 @@
 * First, read over the SpyDrNet [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
-  * work through the tutorial
+  * work through the [tutorial](https://byuccl.github.io/spydrnet/docs/stable/tutorial.html)
   * look through and run the examples
   * refer back to it often
 * Review the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
