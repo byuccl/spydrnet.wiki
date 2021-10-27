@@ -55,3 +55,5 @@ def pin_type(current_instance):
 for instance in netlist.get_instances():
     pin_type(instance)
 ```
+
+* After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
