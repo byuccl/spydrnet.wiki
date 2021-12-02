@@ -1,0 +1,33 @@
+**Importing**
+
+To import a class object found in another module, one can do the following:
+
+`from <path_to_python_module> import <class_object_inside_the_module>`
+
+So to import a class object in SpyDrNet, one would do the following:
+
+`spydrnet.ir.**module** import **class**`
+
+See [this line](https://github.com/byuccl/spydrnet/blob/2cfc33ae367771cd2f3a15f240ebd0ec76841b5f/spydrnet/ir/pin.py#L1) in the SpyDrNet repo for an example. This imports the Element class straight from the Element module found in the SpyDrNet/IR directory.
+
+On the other hand, to import a class object, one can do this:
+
+`from <path_to_directory_where_the_module_is_found> import <class_object_inside_a_module_in_the_directory>`
+
+So in SpyDrNet it would be:
+
+`spydrnet.ir import **class**`
+
+See [this line](https://github.com/ganeshgore/spydrnet/blob/10c3d8c19e904eba6231b9787e085160db8ebe56/spydrnet/ir/pin.py#L1) for an example. This imports the Element class from the IR directory. The [*\_\_init\_\_.py*](https://github.com/ganeshgore/spydrnet/blob/main/spydrnet/ir/__init__.py) file in the directory makes this possible.
+
+**What is the *\_\_init\_\_.py* file?**
+
+> “The role of the *\_\_init\_\_.py* file is similar to the *\_\_init\_\_* function in a Python class. The file is essentially the constructor of your package or directory without it being called such. It sets up how packages or functions will be imported into your other files.” Source: Career Karma
+
+See [this article](https://careerkarma.com/blog/what-is-init-py/#:~:text=The%20__init__.py%20file%20lets%20the%20Python%20interpreter,code%20for%20a%20Python%20module.&text=The%20file%20essentially%20the%20constructor,imported%20into%20your%20other%20files) for the whole description.
+
+With the new extension system, the *\_\_init\_\_.py* file inside of the IR directory is used to handle extending the classes. When one imports a class object using 
+
+`from spydrnet.ir import **class**`
+
+the class object is made discoverable by the *\_\_init\_\_.py* file. But before it returns the class object, it looks for other available plugins to extend the class. This is how we obtain the extended class object. If one imports it using the first method, they will get the normal, unextended object straight from the module’s code. 
