@@ -2,7 +2,7 @@
 
 **Method One**
 
-To import a class object found in another module, one can do the following:
+To import a class found in another module, one can do the following:
 
 `from <path_to_python_module> import <class_object_inside_the_module>`
 
@@ -14,7 +14,7 @@ See [this line](https://github.com/byuccl/spydrnet/blob/2cfc33ae367771cd2f3a15f2
 
 **Method Two**
 
-On the other hand, to import a class object, one can do this:
+On the other hand, one can also do this:
 
 `from <path_to_directory> import <class_object_inside_a_module_in_the_directory>`
 
@@ -26,7 +26,7 @@ See [this line](https://github.com/ganeshgore/spydrnet/blob/10c3d8c19e904eba6231
 
 ## What is the *\_\_init\_\_.py* file?
 
-> “The role of the *\_\_init\_\_.py* file is similar to the *\_\_init\_\_* function in a Python class. The file is essentially the constructor of your package or directory without it being called such. It sets up how packages or functions will be imported into your other files.” Source: Career Karma
+> “The *\_\_init\_\_.py* file lets the Python interpreter know that a directory contains code for a Python module...The role of the *\_\_init\_\_.py* file is similar to the *\_\_init\_\_* function in a Python class. The file is essentially the constructor of your package or directory without it being called such. It sets up how packages or functions will be imported into your other files.” Source: Career Karma
 
 See [this article](https://careerkarma.com/blog/what-is-init-py/#:~:text=The%20__init__.py%20file%20lets%20the%20Python%20interpreter,code%20for%20a%20Python%20module.&text=The%20file%20essentially%20the%20constructor,imported%20into%20your%20other%20files) for the whole description.
 
@@ -34,17 +34,17 @@ Also, the [Python documentation](https://docs.python.org/3/tutorial/modules.html
 
 > "The import statement first tests whether the item is defined in the package; if not, it assumes it is a module and attempts to load it."
 
-So when someone tries to import something from a directory, items defined take precedence over modules with the same name that may also be present in the directory. For example:
+So when someone tries to import something from a directory, items defined (by the *\_\_init\_\_.py* file) take precedence over modules with the same name that may also be present in the directory. For example:
 
 `from spydrnet.ir import Element`
 
-will return an object of the Element class, and not the *element.py* module itself.
+will return the Element class, and not the *element.py* module itself.
 
 ## Importing with SpyDrNet's Extension System
 
-With the new extension system, the [*\_\_init\_\_.py*](https://github.com/ganeshgore/spydrnet/blob/main/spydrnet/ir/__init__.py) file inside of the IR directory is used to handle extending the classes. When one imports a class object using 
+With the new extension system, the [*\_\_init\_\_.py*](https://github.com/ganeshgore/spydrnet/blob/main/spydrnet/ir/__init__.py) file inside of the IR directory is used to handle extending the classes. When one imports a class using 
 
 `from spydrnet.ir import **class**`
 
-the class object is made discoverable by the *\_\_init\_\_.py* file. But before it returns the class object, it looks for other available plugins to extend the class. This is how we obtain the extended class object. If one imports it using the first method, they will get the normal, unextended object straight from the module’s code. 
+the class is made discoverable by the *\_\_init\_\_.py* file. But before it returns the class, it looks for other available plugins to extend it. This is how we obtain the extended class. If one imports it using the first method, they will get the normal, unextended version straight from the module’s code. 
 
