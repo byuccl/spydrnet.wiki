@@ -1,5 +1,7 @@
 ## Importing
 
+Two methods of importing classes are discussed in the following.
+
 **Method One**
 
 To import a class found in another module, one can do the following:
