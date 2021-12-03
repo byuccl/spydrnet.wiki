@@ -48,5 +48,5 @@ With the new extension system, the [*\_\_init\_\_.py*](https://github.com/ganesh
 
 `from spydrnet.ir import **class**`
 
-the class is made discoverable by the *\_\_init\_\_.py* file. But before it returns the class, it looks for other available plugins to extend it. This is how we obtain the extended class. If one imports it using the first method, they will get the normal, unextended version straight from the module’s code. 
+the imported class is the one made discoverable by the *\_\_init\_\_.py* file. But before it returns the class, the functions in *\_\_init\_\_.py* look for other available plugins to extend it. This is how we obtain the extended class. If one imports it using the first method, they will get the normal, unextended version straight from the module’s code. 
 
