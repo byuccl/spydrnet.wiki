@@ -4,7 +4,7 @@ Two methods of importing classes are discussed in the following.
 
 **Method One**
 
-To import a class found in another module, one can do the following:
+To import a class found in another module, one can specify the module and import the class by doing the following:
 
 `from <path_to_python_module> import <class_object_inside_the_module>`
 
@@ -16,7 +16,7 @@ See [this line](https://github.com/byuccl/spydrnet/blob/2cfc33ae367771cd2f3a15f2
 
 **Method Two**
 
-On the other hand, one can also do this:
+On the other hand, one can also specify the directory in which the class is defined. Like this:
 
 `from <path_to_directory> import <class_object_inside_a_module_in_the_directory>`
 
