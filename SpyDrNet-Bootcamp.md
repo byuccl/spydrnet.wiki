@@ -56,7 +56,7 @@ for instance in netlist.get_instances():
     pin_type(instance)
 ```
 
-This is a script that will get you started on how to use the getter functions
+This is a script that will get you started on how to use the getter functions.
 
 ```
 # Imports the SpyDrNet package
