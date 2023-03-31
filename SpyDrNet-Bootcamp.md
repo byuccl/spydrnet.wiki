@@ -56,4 +56,61 @@ for instance in netlist.get_instances():
     pin_type(instance)
 ```
 
+This is a script that will get you started on how to use the getter functions
+
+```
+# Imports the SpyDrNet package
+import spydrnet as sdn
+# Import Selection for pins
+from spydrnet.util.selection import Selection
+
+# Set to True to view all of the information in the netlist or 
+# Set to False to view the information in a more readable format
+print_everything = True
+
+# Loads in the AND_gate netlist
+netlist = sdn.load_example_netlist_by_name("AND_gate")
+
+# This will print all of the information contained in the netlist
+if (print_everything):
+    for library in netlist.get_libraries():
+        print("LIBRARY:", library)
+        if "hdi_primitives" in library.name: # The hdi_primitives library contains all of the primitive types in the netlist
+            for definition in netlist.get_definitions():
+                print("\tDEFINITION", definition) 
+                for port in definition.get_ports():
+                    print("\t\tPORT:", port)   
+                print()      
+        if "work" in library.name: # The work library contains all of instances of each primitive type 
+            for instance in netlist.get_instances():
+                print("\tINSTANCE:", instance)
+                for port in instance.get_ports():
+                    print("\t\tPORT:", port)  # The ports on each instance
+                    for pin in port.get_pins(selection=Selection.OUTSIDE):
+                        print("\t\t\tPINS:", pin.wire) # Wire connected to each port
+                print()
+        print()
+
+else:
+    # This demonstrates how to get the same information as above, but in a more readable format
+    for library in netlist.get_libraries():            
+        print("LIBRARY:", library.name)
+        if "hdi_primitives" in library.name:
+            for definition in netlist.get_definitions():
+                print("\tDEFINITION:", definition.name) 
+                for port in definition.get_ports():
+                    print("\t\tPORT:", port.name)            
+        if "work" in library.name:
+            for instance in netlist.get_instances():
+                print("\tINSTANCE:", instance.name)
+                print("\tTYPE:", instance.reference.name)
+                for port in instance.get_ports():
+                    print("\t\tPORT:", port.name)
+                    print("\t\tDIRECTION:", port.direction)
+                    for pin in port.get_pins(selection=Selection.OUTSIDE):
+                        print("\t\t\tPINS:", pin.wire.cable.name)
+                print()
+        print()
+```
+
 * After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
