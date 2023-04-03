@@ -10,7 +10,7 @@
   * Note: example implementations of these functions can be found in [this example](https://byuccl.github.io/spydrnet/docs/stable/auto_examples/basic/display_info.html)
 * Parents, children, definitions, instances, and references
   * Run the following in [minimal.py](https://byuccl.github.io/spydrnet/docs/stable/auto_examples/basic/minimal.html#sphx-glr-auto-examples-basic-minimal-py):  
-    ```  
+    ```python  
     temp = next(netlist.libraries[0].get_instances("and2_1"),None)  
     print("Instance:",temp.name)  
     print("Reference:",temp.reference.name)  
@@ -44,7 +44,7 @@
   * Outer pins are on instances. Each instance has a set of outer pins that corresponds to its reference definition’s inner pins
   * These pins are the bridge between the definition and outside instances
   * To see where inner and outer pins are used,  run the following in minimal.py (it displays the pin type (class) of each instance and definition's pins)
-```
+```python
 def pin_type(current_instance):
     print("Instance:",current_instance.name," Reference definition:",current_instance.reference.name)
     for pin in current_instance.pins:
@@ -58,7 +58,7 @@ for instance in netlist.get_instances():
 
 This is a script that will get you started on how to use the getter functions.
 
-```
+```python
 # Imports the SpyDrNet package
 import spydrnet as sdn
 # Import Selection for pins
