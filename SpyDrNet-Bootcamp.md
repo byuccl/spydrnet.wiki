@@ -112,9 +112,9 @@ else:
                 print()
         print()
 ```
-Functions added to the SpyDrNet parser and composer
+Flags added to the SpyDrNet parser and composer (these are mostly used for verilog netlists)
 * Parser
-  * architecture - Used for verilog netlist to determine what primitive library to use
+  > architecture - Used for verilog netlist to determine what primitive library to use
   * path_used - (bool) allows for the use of pathlib to find files e.g. filename = pathlib.Path('path_to_file')
 
   * Used for TMR
