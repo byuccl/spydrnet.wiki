@@ -113,14 +113,14 @@ else:
         print()
 ```
 Flags added to the SpyDrNet parser and composer (these are mostly used for verilog netlists)
-* Parser
+> Parser
   * architecture - Used for verilog netlist to determine what primitive library to use
   * path_used - (bool) allows for the use of pathlib to find files e.g. filename = pathlib.Path('path_to_file')
 
   > Flags used for TMR
   * remove_space - (bool) Used to remove the space in verilog netlist primitive names to allow for TMR
 
-* Composer
+> Composer
   * definition_list
   * write_blackbox - (bool) Skips writing black boxes/verilog primitives
   * write_eblif_cname
