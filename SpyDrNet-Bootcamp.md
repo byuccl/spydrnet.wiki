@@ -114,21 +114,20 @@ else:
 ```
 Flags added to the SpyDrNet parser and composer (these are mostly used for verilog netlists)
 * Parser
-  * >architecture - Used for verilog netlist to determine what primitive library to use
+  * architecture - Used for verilog netlist to determine what primitive library to use
   * path_used - (bool) allows for the use of pathlib to find files e.g. filename = pathlib.Path('path_to_file')
 
-  * Used for TMR
-    * remove_space - (bool) Used to remove the space in verilog netlist primitive names to allow for TMR
+  > Flags used for TMR
+  * remove_space - (bool) Used to remove the space in verilog netlist primitive names to allow for TMR
 
 * Composer
-  
   * definition_list
   * write_blackbox - (bool) Skips writing black boxes/verilog primitives
   * write_eblif_cname
   * defparam - (bool) Compose parameters in *defparam* statements instead of using #()
 
-  * Used for TMR
-    * voters - Used for verilog netlists to add the voters to the composed netlist
-    * reinsert_space - (bool) Used to reinsert the space at the end of verilog netlist primitives that were removed for TMR
+  > Flags used for TMR
+  * voters - Used for verilog netlists to add the voters to the composed netlist
+  * reinsert_space - (bool) Used to reinsert the space at the end of verilog netlist primitives that were removed for TMR
 
 * After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
