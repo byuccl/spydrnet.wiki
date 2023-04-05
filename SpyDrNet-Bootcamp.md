@@ -127,6 +127,6 @@ Flags added to the SpyDrNet parser and composer (these are mostly used for veril
   * defparam - (bool) Compose parameters in *defparam* statements instead of using #()
 
   * > Flags used for TMR
-  * voters - Used for verilog netlists to add the voters to the composed netlist
+  * voters - List of voters for verilog netlists to add to the composed netlist
   * reinsert_space - (bool) Used to reinsert the space at the end of verilog netlist primitives that were removed for TMR
 > After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
