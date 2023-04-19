@@ -124,4 +124,7 @@ Flags added to the SpyDrNet parser and composer (these are mostly used for veril
   * > Flags used for TMR
   * voters - List of voters for verilog netlists to add to the composed netlist
 
+A presentation of SpyDrNet
+[SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
+
 ** After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
