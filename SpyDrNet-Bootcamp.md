@@ -117,9 +117,8 @@ Flags added to the SpyDrNet parser and composer (these are mostly used for veril
   * architecture - Used for verilog netlist to determine what primitive library to use
 
 > Composer
-  * definition_list
   * write_blackbox - (bool) Skips writing black boxes/verilog primitives
-  * write_eblif_cname
+  * write_eblif_cname - (bool) Flag used for eblif (Yosys to F4PGA) 
   * defparam - (bool) Compose parameters in *defparam* statements instead of using #()
 
   * > Flags used for TMR
