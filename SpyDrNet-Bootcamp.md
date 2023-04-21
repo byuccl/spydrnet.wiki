@@ -1,9 +1,9 @@
 # Getting started with SpyDrNet
 
-* Here is a presentation explaining what [SpyDrNet](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf) is.
+* Here is a high level presentation of [SpyDrNet](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
 
 * Read over the SpyDrNet [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
-  * work through the [tutorial](https://byuccl.github.io/spydrnet/docs/stable/tutorial.html)
+  * work through the [tutorial](https://byuccl.github.io/spydrnet/docs/stable/overview/index.html)
   * look through and run the examples
   * refer back to it often
 * Review the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
