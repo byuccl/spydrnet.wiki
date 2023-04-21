@@ -1,8 +1,13 @@
-* First, read over the SpyDrNet [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
+# Getting started with SpyDrNet
+
+* Here is a presentation explaining what [SpyDrNet](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf) is.
+
+* Read over the SpyDrNet [documentation](https://byuccl.github.io/spydrnet/docs/stable/index.html)
   * work through the [tutorial](https://byuccl.github.io/spydrnet/docs/stable/tutorial.html)
   * look through and run the examples
   * refer back to it often
 * Review the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
+## Basic Netlist Information
 * Write functions that do the following to get a feel for SpyDrNet:
   * Print the names of all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
@@ -55,7 +60,7 @@ def pin_type(current_instance):
 for instance in netlist.get_instances():
     pin_type(instance)
 ```
-
+## Getter Functions
 This is a script that will get you started on how to use the getter functions.
 
 ```python
@@ -112,6 +117,8 @@ else:
                 print()
         print()
 ```
+
+## Parser and Composer arguments
 Flags added to the SpyDrNet parser and composer (these are mostly used for verilog netlists)
 > Parser
   * architecture - Used for verilog netlist to determine what primitive library to use
@@ -121,10 +128,9 @@ Flags added to the SpyDrNet parser and composer (these are mostly used for veril
   * write_eblif_cname - (bool) Flag used for eblif (Yosys to F4PGA) 
   * defparam - (bool) Compose parameters in *defparam* statements instead of using #()
 
-  * > Flags used for TMR
+  > Used for TMR
   * voters - List of voters for verilog netlists to add to the composed netlist
 
-A presentation of SpyDrNet
-[SpyDrNet.pdf](https://github.com/byuccl/spydrnet/files/11276302/Powerpoint.SpyDrNet.pdf)
+## Adding to Bootcamp
 
-** After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
+* After working through all of this, if you have any suggestions/ideas on how to make this bootcamp better, please edit the page directly or open an issue!
