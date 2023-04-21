@@ -7,7 +7,7 @@
   * look through and run the examples
   * refer back to it often
 * Review the [cheat sheet](https://github.com/byuccl/spydrnet/wiki/Definitions-Cheat-Sheet) for simple definitions of each API element
-## Finding Basic Netlist Information
+## Basic Netlist Information
 * Write functions that do the following to get a feel for SpyDrNet:
   * Print the names of all libraries and their definitions
   * Print the hierarchy of the design starting from the top instance
